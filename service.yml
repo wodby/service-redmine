@@ -13,12 +13,12 @@ labels:
 options:
 - version: '7.0'
   default: true
-  tag: 7.0-r4
-  digest: sha256:77467669f9347a287fbb61eae273cabe7ad8170ea1cda8bac575d65c5840d1db
+  tag: 7.0-r5
+  digest: sha256:ec03407c909c7fab8ded84465faa7cd705a46b616e880782f61dbd363fb2314b
 - version: '6.1'
-  tag: 6.1-r4
+  tag: 6.1-r5
 
-  digest: sha256:d48c5c38234192465db2e34c0f407e60fb5425d497e2f2a14aa94fe5c4ecb353
+  digest: sha256:c3ff2f26cc12a5211fc98994f0b3b8ce9a24e0bdbfcee0ce8e22a8828242db74
 endpoints:
 - name: redmine
   ports:
